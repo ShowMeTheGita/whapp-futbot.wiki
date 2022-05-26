@@ -8,7 +8,7 @@ _At this point you need an extra phone number to send messages from that number 
 7. Send a message from the test phone number to yours
 8. In the terminal you should now see your test phone number chat id
 9. Copy the id and stop the program
-10. Replace the value of 'devChat' with your id
+10. Replace the value of 'devChat' (line 18 of index.js) with your id
 11. Restart the app (tip: change the console.log on line 37 from 'message.chatId' to 'message' to see all of the data received from an incoming message' 
 12. Rescan the QR code (unfortunately this must done everytime the program restarts, still working on a workaround)
 
