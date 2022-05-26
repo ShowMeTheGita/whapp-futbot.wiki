@@ -3,6 +3,7 @@
 3. Switch to 'develop' branch (create a new branch from this branch either for your own tests, or address specific issues (include issue number on the new branch name if that is the case))
 4. Run `npm install`
 5. Start the program with `node start` or `node index.js`
+-- At this point you need an extra phone number to send messages from that number to yours. You can get one free with chat functionality included by creating a free account on [landbot](https://landbot.io/)
 6. After the QR code shows on the terminal, use your own whatsapp to scan it and link your phone number account
 7. Send a message from the test phone number to yours
 8. In the terminal you should now see your test phone number chat id
